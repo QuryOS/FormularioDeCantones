@@ -1,1 +1,0 @@
-Sube este ZIP a la página principal del repositorio. Crea la carpeta cantones con enviar.html y recibir.html.
